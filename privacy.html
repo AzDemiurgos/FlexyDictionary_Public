@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Dictionary — Privacy Policy</title>
+  <link rel="stylesheet" href="web-style.css">
+</head>
+<body>
+<main>
+  <nav><a href="index.html">App</a><a href="privacy.html">Privacy Policy</a><a href="support.html">Support</a></nav>
+  <article class="card">
+    <div class="policy-toolbar">
+      <label for="language">Language</label>
+      <select id="language">
+        <option value="en">English</option>
+        <option value="ru">Русский</option>
+        <option value="es">Español</option>
+        <option value="ar">العربية</option>
+      </select>
+    </div>
+    <div id="policy" class="policy" role="document" aria-live="polite">Loading privacy policy…</div>
+  </article>
+  <footer>© 2026 [COPYRIGHT_HOLDER_REQUIRED]</footer>
+</main>
+<script>
+  const policy = document.getElementById('policy');
+  const selector = document.getElementById('language');
+  const supported = new Set(['en', 'ru', 'es', 'ar']);
+  const systemLanguage = (navigator.language || 'en').split('-')[0];
+  selector.value = supported.has(systemLanguage) ? systemLanguage : 'en';
+
+  async function loadPolicy() {
+    const language = selector.value;
+    document.documentElement.lang = language;
+    document.documentElement.dir = language === 'ar' ? 'rtl' : 'ltr';
+    try {
+      const response = await fetch(`legal/privacy_${language}.md`);
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      policy.textContent = await response.text();
+    } catch (error) {
+      policy.textContent = 'The privacy policy could not be loaded. Please try again later.';
+      console.error(error);
+    }
+  }
+
+  selector.addEventListener('change', loadPolicy);
+  loadPolicy();
+</script>
+</body>
+</html>
