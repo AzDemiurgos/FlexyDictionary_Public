@@ -1,13 +1,13 @@
-# Política de privacidad de Mi Diccionario
+# Política de privacidad de Flexy Dictionary
 
 Fecha de entrada en vigor: 02-12-2026
 
-Desarrollador: [DEVELOPER_NAME_REQUIRED]
+Desarrollador: Demiurgos Forge
 Contacto de soporte: [SUPPORT_EMAIL_REQUIRED]
 
 ## Datos almacenados en el dispositivo
 
-Mi Diccionario no usa cuentas ni un servidor del desarrollador. Guarda en almacenamiento privado de Android el nombre de perfil, diccionarios e idiomas, palabras, traducciones, transcripciones, categorías gramaticales, ejemplos, notas, etiquetas, imágenes, puntuaciones, historial de estudio, fechas y preferencias.
+Flexy Dictionary no usa cuentas ni un servidor del desarrollador. Guarda en almacenamiento privado de Android el nombre de perfil, diccionarios e idiomas, palabras, traducciones, transcripciones, categorías gramaticales, ejemplos, notas, etiquetas, imágenes, puntuaciones, historial de estudio, fechas y preferencias.
 
 Android Auto Backup y la transferencia de datos del dispositivo están desactivadas. La app no sube automáticamente los datos locales a la nube.
 
@@ -31,7 +31,7 @@ La importación solo lee el archivo elegido y lo copia temporalmente a caché pr
 
 ## Eliminación y retención
 
-Se pueden eliminar diccionarios, palabras y etiquetas en la app. La eliminación también borra registros de estudio dependientes e imágenes privadas, cuando corresponda. Para borrar todos los datos privados, desinstala Mi Diccionario o borra sus datos desde Ajustes de Android. La propia app desactiva Android backup; Android puede mantener registros del sistema conforme al sistema operativo.
+Se pueden eliminar diccionarios, palabras y etiquetas en la app. La eliminación también borra registros de estudio dependientes e imágenes privadas, cuando corresponda. Para borrar todos los datos privados, desinstala Flexy Dictionary o borra sus datos desde Ajustes de Android. La propia app desactiva Android backup; Android puede mantener registros del sistema conforme al sistema operativo.
 
 Los archivos exportados no se borran al desinstalar. Elimínalos en el destino donde se guardaron. La retención de solicitudes de red depende de los servicios externos y de sus políticas.
 

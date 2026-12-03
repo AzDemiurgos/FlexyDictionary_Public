@@ -1,13 +1,13 @@
-# Privacy Policy for My Dictionary
+# Privacy Policy for Flexy Dictionary
 
 Effective date: 2026-12-02
 
-Developer: [DEVELOPER_NAME_REQUIRED]
+Developer: Demiurgos Forge
 Support contact: [SUPPORT_EMAIL_REQUIRED]
 
 ## Data stored on your device
 
-My Dictionary has no account system or developer-operated backend. The app stores in app-private Android storage the profile name you enter, dictionaries and language pairs, words and their translations, transcription, part of speech, examples, notes, tags, images, ratings, review history, timestamps and app preferences.
+Flexy Dictionary has no account system or developer-operated backend. The app stores in app-private Android storage the profile name you enter, dictionaries and language pairs, words and their translations, transcription, part of speech, examples, notes, tags, images, ratings, review history, timestamps and app preferences.
 
 Android Auto Backup and Android device-transfer backup are disabled. The app does not automatically upload your local data to cloud storage.
 
@@ -31,7 +31,7 @@ Import reads only the file you select and temporarily copies it into app-private
 
 ## Deletion and retention
 
-You can delete dictionaries, words and tags within the app. Deleting a dictionary or word removes its dependent local study records and, where applicable, private image files. To delete all app-private data, uninstall My Dictionary or clear its app data in Android settings. Android may retain system-level uninstall or backup records according to the operating system; My Dictionary itself disables Android app backup.
+You can delete dictionaries, words and tags within the app. Deleting a dictionary or word removes its dependent local study records and, where applicable, private image files. To delete all app-private data, uninstall Flexy Dictionary or clear its app data in Android settings. Android may retain system-level uninstall or backup records according to the operating system; Flexy Dictionary itself disables Android app backup.
 
 Downloaded exports are not deleted by uninstalling the app. Delete those files using the app or storage provider where you saved them. Third-party lookup services determine retention of requests they receive; consult their policies for details.
 
