@@ -3,7 +3,7 @@
 Effective date: 2026-12-02
 
 Developer: Demiurgos Forge
-Support contact: [SUPPORT_EMAIL_REQUIRED]
+Support contact: dev.demiurgos.support@gmail.com
 
 ## Data stored on your device
 
@@ -45,4 +45,4 @@ Open Source Licenses in the About screen lists package notices supplied by the i
 
 ## Contact
 
-Privacy questions and support requests should be sent to [SUPPORT_EMAIL_REQUIRED]. Replace this placeholder before publication.
+Privacy questions and support requests should be sent to dev.demiurgos.support@gmail.com.

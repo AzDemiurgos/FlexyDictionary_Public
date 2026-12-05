@@ -3,7 +3,7 @@
 Fecha de entrada en vigor: 02-12-2026
 
 Desarrollador: Demiurgos Forge
-Contacto de soporte: [SUPPORT_EMAIL_REQUIRED]
+Contacto de soporte: dev.demiurgos.support@gmail.com
 
 ## Datos almacenados en el dispositivo
 
@@ -45,4 +45,4 @@ La pantalla Licencias de código abierto muestra los avisos proporcionados por l
 
 ## Contacto
 
-Envía consultas de privacidad y soporte a [SUPPORT_EMAIL_REQUIRED]. Sustituye este marcador antes de publicar.
+Envía consultas de privacidad y soporte a dev.demiurgos.support@gmail.com.

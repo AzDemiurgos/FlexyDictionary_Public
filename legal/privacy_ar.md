@@ -3,7 +3,7 @@
 تاريخ السريان: 02-12-2026
 
 المطور: Demiurgos Forge
-جهة دعم: [SUPPORT_EMAIL_REQUIRED]
+جهة دعم: dev.demiurgos.support@gmail.com
 
 ## البيانات المخزنة على الجهاز
 
@@ -45,4 +45,4 @@
 
 ## الاتصال
 
-أرسل أسئلة الخصوصية وطلبات الدعم إلى [SUPPORT_EMAIL_REQUIRED]. يجب استبدال هذه العلامة قبل النشر.
+أرسل أسئلة الخصوصية وطلبات الدعم إلى dev.demiurgos.support@gmail.com.
